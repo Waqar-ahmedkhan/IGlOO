@@ -5,8 +5,12 @@
   "buildCommand": "",
   "outputDirectory": "site",
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/portfolio/pudgy-penguins", "destination": "/portfolio/twinhub", "permanent": true },
+    { "source": "/portfolio/overpass", "destination": "/portfolio/vr-boxing", "permanent": true }
+  ],
   "rewrites": [
-    { "source": "/portfolio/overpass", "destination": "/portfolio/overpass/index.html" },
-    { "source": "/portfolio/pudgy-penguins", "destination": "/portfolio/pudgy-penguins/index.html" }
+    { "source": "/portfolio/twinhub", "destination": "/portfolio/twinhub/index.html" },
+    { "source": "/portfolio/vr-boxing", "destination": "/portfolio/vr-boxing/index.html" }
   ]
 }
