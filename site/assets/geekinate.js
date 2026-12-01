@@ -3,9 +3,9 @@ const linkedIn = 'https://www.linkedin.com/company/geekinate';
 const twitter = 'https://x.com/geekinate';
 
 export const geekinate = {
-  colorLogo: '#c7ff73',
-  colorProjectTitle: '#a7dd6c',
-  colorProjectText: '#d8e0e9',
+  colorLogo: '#ffffff',
+  colorProjectTitle: '#c6e6ff',
+  colorProjectText: '#f2f8ff',
   manifesto: {
     title: 'Geekinate',
     text:
@@ -21,7 +21,7 @@ export const geekinate = {
       label: 'Website + marketing',
       temp: 0,
       obj: 'cube3',
-      accent: '#c7ff73',
+      accent: '#9edaff',
       interior: {
         enabled: true,
         title: 'Project overview',
@@ -41,7 +41,7 @@ export const geekinate = {
       label: 'Game development',
       temp: -3,
       obj: 'cube1',
-      accent: '#c4b3ff',
+      accent: '#c9c0ff',
       interior: {
         enabled: true,
         title: 'Project overview',
