@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "site",
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/portfolio/overpass", "destination": "/portfolio/overpass/index.html" },
+    { "source": "/portfolio/pudgy-penguins", "destination": "/portfolio/pudgy-penguins/index.html" }
+  ]
+}

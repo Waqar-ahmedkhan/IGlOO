@@ -1,9 +1,22 @@
-node_modules/
-dist/
-*.tsbuildinfo
+# Local website capture and the helper that depends on it.
+/README.txt
+/serve.py
+/build_site.py
+/assets/
+/canvas/
+/pages/
+/reports/
+/shadow-dom/
+/source-code/
+/ui/
+
+# Local configuration, credentials, and generated files.
+/.agents/
+/.aws/
+/.codex/
+/.vercel/
 .env
 .env.*
 !.env.example
-.aws/
-.codex/
-.agents/
+__pycache__/
+*.py[cod]
