@@ -75,21 +75,6 @@
   letter-spacing: -0.025em;
 }
 
-.studio-menu-content h2 {
-  margin: 1rem 0 0.25rem;
-  padding-block-start: 0.75rem;
-  border-block-start: 1px solid var(--studio-line);
-  color: var(--studio-muted);
-  font-size: 0.8125rem;
-  font-weight: 650;
-}
-
-.studio-menu-content h2:first-child {
-  margin-block-start: 0;
-  padding-block-start: 0;
-  border: 0;
-}
-
 .studio-menu-content nav {
   display: grid;
 }
@@ -98,11 +83,6 @@
   margin: 0.375rem 0 0.5rem;
   color: var(--studio-muted);
   font-size: 0.9375rem;
-}
-
-.studio-menu-content strong {
-  color: var(--studio-text);
-  font-weight: 650;
 }
 
 .studio-menu a {
@@ -129,11 +109,6 @@
   border-width: 1px 1px 0 0;
   content: '';
   transform: rotate(45deg);
-}
-
-.studio-menu .studio-contact {
-  width: fit-content;
-  font-weight: 650;
 }
 
 .studio-menu :is(a, summary):hover {
